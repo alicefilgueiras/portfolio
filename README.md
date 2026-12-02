@@ -30,3 +30,7 @@
 * **Processo importa tanto quanto o resultado:** documentar decisões e caminhos percorridos ajuda a consolidar repertório.
 * **Identidade própria:** cada projeto carrega traços da minha visão, sensibilidade e curiosidade.
 * **Sempre em construção:** um bom portfólio está vivo e amadurece junto com quem o constrói.
+
+  ---
+
+  **🎨 Meu portifólio -** https://alicefilgueiras.github.io/portifolio/
